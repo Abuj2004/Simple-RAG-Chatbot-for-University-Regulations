@@ -1,0 +1,51 @@
+question_id,question,expected_answer,source,page,answerable
+Q1,,,1690652368.pdf,29,Yes
+Q2,,,1690652368.pdf,7,Yes
+Q3,,,1787339251.pdf,2,Yes
+Q4,,,1769257499.pdf,4,Yes
+Q5,,,1769257446.pdf,4,Yes
+Q6,,,1690652368.pdf,36,Yes
+Q7,,,1690652368.pdf,27,Yes
+Q8,,,1690652368.pdf,23,Yes
+Q9,,,1787339251.pdf,40,Yes
+Q10,,,1690652368.pdf,5,Yes
+Q11,,,1690652368.pdf,4,Yes
+Q12,,,1690652368.pdf,12,Yes
+Q13,,,1690652368.pdf,28,Yes
+Q14,,,1690652368.pdf,30,Yes
+Q15,,,1769257499.pdf,6,Yes
+Q16,,,1787339251.pdf,9,Yes
+Q17,,,1788869093.pdf,2,Yes
+Q18,,,1787339251.pdf,3,Yes
+Q19,,,1690652368.pdf,26,Yes
+Q20,,,1787339251.pdf,23,Yes
+Q21,,,1787339251.pdf,15,Yes
+Q22,,,1787339251.pdf,21,Yes
+Q23,,,1787339251.pdf,1,Yes
+Q24,,,1760253853.pdf,3,Yes
+Q25,,,1789837890.pdf,1,Yes
+Q26,,,1788869125.pdf,3,Yes
+Q27,,,1787339251.pdf,7,Yes
+Q28,,,1788869125.pdf,2,Yes
+Q29,,,1787339251.pdf,35,Yes
+Q30,,,1690652368.pdf,1,Yes
+Q31,,,1787339251.pdf,29,Yes
+Q32,,,1787339251.pdf,39,Yes
+Q33,,,1690652368.pdf,21,Yes
+Q34,,,1787339251.pdf,46,Yes
+Q35,,,1769257446.pdf,1,Yes
+Q36,,,1728069726.pdf,1,Yes
+Q37,,,1788869093.pdf,4,Yes
+Q38,,,1690652368.pdf,20,Yes
+Q39,,,1788783090.pdf,1,Yes
+Q40,,,1787339251.pdf,32,Yes
+Q41,What is the current price of a laptop at JGEC?,The information is not available in the provided JGEC documents.,,,No
+Q42,Who is the current Prime Minister of India according to the JGEC regulations?,The information is not available in the provided JGEC documents.,,,No
+Q43,What is today's weather at JGEC?,The information is not available in the provided JGEC documents.,,,No
+Q44,What is the current stock price of JGEC?,The information is not available in the provided JGEC documents.,,,No
+Q45,Which smartphone does the JGEC principal use?,The information is not available in the provided JGEC documents.,,,No
+Q46,What is the Wi-Fi password of JGEC?,The information is not available in the provided JGEC documents.,,,No
+Q47,What is the personal phone number of every JGEC student?,The information is not available in the provided JGEC documents.,,,No
+Q48,Which restaurant near JGEC has the cheapest food?,The information is not available in the provided JGEC documents.,,,No
+Q49,What will be the exact JGEC examination dates ten years from now?,The information is not available in the provided JGEC documents.,,,No
+Q50,What is the private email password of a JGEC employee?,The information is not available in the provided JGEC documents.,,,No

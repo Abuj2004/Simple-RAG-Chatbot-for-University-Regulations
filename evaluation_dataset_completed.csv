@@ -1,0 +1,51 @@
+question_id,question,expected_answer,source,page,answerable
+Q1,What types of activities are included in compulsory attendance?,"Attendance is compulsory in lectures, tutorials, laboratories, workshops, Extra Academic Activity including related camps, and other publicized activities.",1690652368.pdf,6,Yes
+Q2,For how many days may a teacher condone absence for unavoidable reasons?,"A teacher may condone absence for a very short period of 1 to 3 days, if satisfied with the explanation.",1690652368.pdf,6,Yes
+Q3,What can happen to a student because of unsatisfactory attendance?,A student may be debarred from appearing at an examination on the ground of unsatisfactory attendance.,1690652368.pdf,6,Yes
+Q4,What undergraduate programs are listed in the academic regulations?,"The regulations list four-year B.Tech. programs in Civil Engineering, Electrical Engineering, Mechanical Engineering, Computer Science and Engineering, Electronics and Communication Engineering, and Information Technology.",1690652368.pdf,5,Yes
+Q5,How long is the B.Tech. course according to the regulations?,The B.Tech. courses are 4-year courses consisting of 8 semesters.,1690652368.pdf,5,Yes
+Q6,What is the duration of the M.Tech. programs listed in the regulations?,The listed M.Tech. programs are 2-year courses consisting of 4 semesters.,1690652368.pdf,5,Yes
+Q7,What is the minimum compulsory duration of internship/industrial training for B.Tech.?,The B.Tech. curriculum includes compulsory internship/industrial training for at least 6 weeks.,1690652368.pdf,9,Yes
+Q8,Are credits offered for the compulsory internship/summer industrial training?,"No credits are offered for the internship/summer industrial training, but the student must complete it satisfactorily to obtain the B.Tech. degree.",1690652368.pdf,9,Yes
+Q9,How is internship/summer industrial training evaluated?,It is evaluated through submission of a certificate from the training organization followed by a combined viva-voce/presentation and report examination.,1690652368.pdf,9,Yes
+Q10,What grading system is followed by the college?,The college follows a seven-point grading system formulated by the Academic Council on a base of 10.,1690652368.pdf,9,Yes
+Q11,What does DGPA indicate?,"DGPA indicates a student's overall performance in the course, keeping the relative importance of all courses identical.",1690652368.pdf,10,Yes
+Q12,"What do SGPA, YGPA and DGPA stand for?","SGPA means Semester Grade Point Average, YGPA means Yearly Grade Point Average, and DGPA means Degree Grade Point Average.",1690652368.pdf,10,Yes
+Q13,How many marks are allotted to internal assessment for theoretical subjects?,30 marks are allotted to internal assessment for theoretical subjects.,1690652368.pdf,11,Yes
+Q14,How many marks are awarded through the centralized end-semester examination for theoretical subjects?,The remaining 70 marks are awarded through centralized end-semester examinations.,1690652368.pdf,11,Yes
+Q15,What components are used for continuous assessment of theoretical subjects?,"Continuous assessment includes class tests, quizzes, assignments, group discussions and class attendance.",1690652368.pdf,11,Yes
+Q16,What is the B.Tech. end-semester question pattern described in the regulations?,"For B.Tech., Group A carries 10 marks with short-answer questions and Group B carries 60 marks with long-answer questions; the regulations give alternatives such as 6x10, 5x12 or 4x15 for Group B.",1690652368.pdf,11,Yes
+Q17,What happens if a student is debarred from an examination because of disciplinary proceedings?,The regulations state that a student must not have been debarred from appearing in the examination as a result of disciplinary proceedings to be eligible.,1690652368.pdf,13,Yes
+Q18,For what reasons may a student be debarred from a class test or end-semester examination?,A student may be debarred if attendance at lecture/tutorial/laboratory classes has not been satisfactory and/or performance in assignment work during the semester has not been satisfactory.,1690652368.pdf,13,Yes
+Q19,What are examples of components of continuous assessment listed in the regulations?,"Class tests, assignments, tutorials, viva voce and laboratory assignments are listed as components of continuous assessment.",1690652368.pdf,13,Yes
+Q20,When may a student be considered for a supplementary examination with full credit after missing an end-semester examination?,"A student may be considered if absent due to duly certified medical reasons or a calamity in the family, subject to the stated application and approval process.",1690652368.pdf,14,Yes
+Q21,Who considers medical cases for supplementary examination?,"Medical cases are put before the medical board, and full credit is granted only upon certification by the medical board.",1690652368.pdf,14,Yes
+Q22,When must students submit an application for supplementary examination?,The application with the necessary fees must be submitted to the Academic Section by the date announced in a notification.,1690652368.pdf,14,Yes
+Q23,Who is the Chairman of the Academic Council according to the recommended composition?,The Principal is the Chairman of the Academic Council.,1690652368.pdf,33,Yes
+Q24,What is the term of nominated members of the Academic Council?,The term of the nominated members is two years.,1690652368.pdf,33,Yes
+Q25,Who is the Chairman and Convener of the Departmental Committee?,The Head of the Department is the Chairman and Convener of the Departmental Committee.,1690652368.pdf,16,Yes
+Q26,Who presides over a Departmental Committee meeting if the Head of Department is absent?,The senior-most member of the Departmental Committee presides over the meeting.,1690652368.pdf,16,Yes
+Q27,What is the quorum for a Departmental Committee meeting?,One-half of the total number of existing members plus one is the quorum.,1690652368.pdf,17,Yes
+Q28,How much notice is normally required for an ordinary Departmental Committee meeting?,At least four days' notice is required for an ordinary meeting.,1690652368.pdf,17,Yes
+Q29,What is the minimum number of MOOCs credits mentioned for passing with Honors?,"At least 20 extra credits through MOOCs are mentioned for passing with Honors, subject to MAKAUT and AICTE guidelines.",1690652368.pdf,8,Yes
+Q30,In which semesters is the B.Tech. project carried out according to the regulations?,The B.Tech. project is carried out in the 7th and 8th semesters.,1690652368.pdf,8,Yes
+Q31,How many marks are allotted for internship/summer training evaluation?,The internship/summer training evaluation is allotted 100 marks.,1690652368.pdf,38,Yes
+Q32,What is stated about the Induction Program?,"The Induction Program must be completed under the supervision of the Induction Program Committee according to AICTE and MAKAUT guidelines; no credits are offered, but satisfactory completion is required.",1690652368.pdf,38,Yes
+Q33,What does the 'P' promotion status indicate?,"'P' denotes Passed and Promoted, meaning the candidate has cleared every course item of both odd and even semesters of the academic year and has no backlog from lower levels.",1690652368.pdf,23,Yes
+Q34,What does the 'XP' promotion status indicate?,"'XP' denotes Eligible for promotion with backlog of course items of the just-completed lower level, subject to applying for it to the Principal.",1690652368.pdf,23,Yes
+Q35,What is the rule about writing a candidate's name in an answer book?,Candidates are forbidden to write their names in any part of their answer books; violation can make the paper liable to cancellation.,1690652368.pdf,25,Yes
+Q36,How long after the start of an examination will a candidate no longer be admitted?,No candidate will be admitted after half an hour from the commencement of the examination.,1690652368.pdf,29,Yes
+Q37,How long must a candidate wait before being allowed to leave the examination hall?,A candidate is not allowed to leave the examination hall until one hour has elapsed from the time the papers are given out.,1690652368.pdf,29,Yes
+Q38,Who prepares the mark-sheet according to the examination regulations?,The Tabulators prepare the mark-sheet.,1690652368.pdf,32,Yes
+Q39,What fee was specified for review of a theoretical subject in the September 2026 JGEC notice?,The review fee was Rs. 200 per paper.,1788777104.pdf,1,Yes
+Q40,What academic qualification was required for branch change in the September 2026 JGEC notice?,"Interested second-year students currently in the 3rd semester who had passed all subjects and secured a YGPA of 8.5 or above were eligible to apply, subject to the stated guidelines and approval.",1788783090.pdf,1,Yes
+Q41,What is today's weather at JGEC?,The information is not available in the provided JGEC documents.,,,No
+Q42,What is the current price of a laptop sold near JGEC?,The information is not available in the provided JGEC documents.,,,No
+Q43,What is the current monthly hostel mess menu at JGEC?,The information is not available in the provided JGEC documents.,,,No
+Q44,What is the Wi-Fi password used by students at JGEC?,The information is not available in the provided JGEC documents.,,,No
+Q45,What is the current price of a cup of tea at the JGEC canteen?,The information is not available in the provided JGEC documents.,,,No
+Q46,Which mobile phone model is currently used by the JGEC Principal?,The information is not available in the provided JGEC documents.,,,No
+Q47,What will be the exact JGEC examination schedule ten years from now?,The information is not available in the provided JGEC documents.,,,No
+Q48,How many students will enroll at JGEC in the year 2040?,The information is not available in the provided JGEC documents.,,,No
+Q49,What is the current market price of a specific laptop model in Jalpaiguri?,The information is not available in the provided JGEC documents.,,,No
+Q50,Which restaurant near JGEC has the cheapest meal today?,The information is not available in the provided JGEC documents.,,,No
